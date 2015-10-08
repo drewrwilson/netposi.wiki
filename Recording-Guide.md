@@ -18,6 +18,28 @@ When you've just ran into someone you want to interview, there is always an oppo
 
 When using this recording method, there will be background noise. It's especially important to follow the general rule of capturing a few seconds before talking beings and after it stops in order for editing to get the fingerprint of the background noise and mask it with transitions. If the background noise is louder than average, record a full minute of it for masking use. 
 
+### In Person Field Recording (Dedicated Mic / Yeti)
+
+An even better situation is if you have the opportunity to use a dedicated mic to record the interview.
+
+#### USB Mic (Yeti)
+
+You don't need to setup any soundflower magic if you have a dedicated mic. Just open QuickTime or Audacity and change the microphone input to the Yeti's and follow the steps below (don't change the output to the Yeti, only the input):
+
+* Make sure your capture profile switch is set to the right pattern. [Here are the pattern symbols](http://www.bluemic.com/yeti/#pattern-modes). 
+* If you're doing an interview style, you (at least) should be wearing the talkback headphones (that plug into the bottom of the mic). The talkback headphones let you know how the levels are sounding -- If you're too loud or they're too quiet, adjust the position of the mic or adjust your own voice's volume. You want each person to be at the same volume level, as it saves a lot of editing time.
+  * If possible, get a headphone splitter and have both people wearing the talkback headphones. It's weird at first, but for most people it makes get into a more comfortable speaking mood. 
+  * If there's too much background noise in the talkback headphones then lower the gain and get closer to the mic!  
+* Test the GAIN level of the Microphone. The gain is how much the mic is boosting the raw audio. If it's boosted too little, the audio will be quiet and softer details might be lost. If it's boosted too much, the audio will be blown out and the softest details will overtake the entire scene. 
+    * In Audacity: Hit record and have the people say a few sentences. Watch the level meters (there's two for the output and two for the input, each bar is for L/R). The red bar is the peak. The audio should never peak at 0, that means you've blown your audio out and lost data. On the spectral editor [this is what blown out audio looks like (the peaks hitting the top of the window)](http://i.imgur.com/Eb8bgjv.png). It's okay for a cough to blow the audio out, because that will be edited out. 
+* How to know if your voice is balanced with their voice: the spectral chart should have similar heights, and the level meter should have similar peaks.
+    * [Too quiet](http://i.imgur.com/STiDPEC.png)
+    * [Just right](http://i.imgur.com/Ho6moeF.png)
+    * [Too loud (left)](https://i1.creativecow.net/u/88235/audioprobemlinevsmic.png)
+* Follow the general best practices - record 5 seconds before and after to capture the background fingerprint. 
+* You can be further away from the Yeti since it is a sensitive mic. You just need to up the gain (which will pick up more background noise inadvertently.) This is a tradeoff and the right balance is found by listening carefully to the talkback headphones. 
+* Note that the Volume knob on the yeti means the talkback headphones volumne, and is completely seperate from the gain. For setup, you can up the talkback volume so you can hear the slightest detail, but for conversation, the talkbalk volume should be at a comfortable level. 
+
 ### Skype/Hangouts/Computer recording
 Skype and Hangouts are the go-to options for field recording, since it's easier to setup a video call rather than a in person meeting. There are a few parts to the recording process
 
